@@ -119,4 +119,4 @@ npm run dev
 
 ## 🌐 Live Application
 
-**Fluenta:** https://fluenta.onrender.com/login
+**Fluenta:** https://fluenta.onrender.com/signup
